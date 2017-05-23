@@ -1,4 +1,4 @@
-### Folder naming
+### Layout
 
 Marlin-Custom folder follows layout:
 ```
@@ -10,7 +10,8 @@ A-model = name of the model
 
 A-flavor = name of feature set
 
-for example
+### Example
+
 ```
 Marlin-Custom/Wanhao/Duplicator-6/Basic
 ```
