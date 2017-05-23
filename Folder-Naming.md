@@ -10,8 +10,15 @@ A-model = name of the model
 
 A-flavor = name of feature set
 
-### Example
+for example
 
 ```
 Marlin-Custom/Wanhao/Duplicator-6/Basic
+```
+### Download
+
+Final firmware artifact in the repository will reflect same name pattern:
+
+```
+Marlin-Custom/Wanhao/Duplicator-6/Basic/Wanhao_Duplicator-6_Basic_2017-05-23.hex.zip
 ```
