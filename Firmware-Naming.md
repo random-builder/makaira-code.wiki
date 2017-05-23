@@ -1,4 +1,4 @@
-### Layout
+### Folder Layout
 
 Marlin-Custom folder follows layout:
 ```
@@ -15,10 +15,17 @@ for example
 ```
 Marlin-Custom/Wanhao/Duplicator-6/Basic
 ```
-### Download
+### Download Location
 
 Final firmware artifact in the repository will reflect same name pattern:
 
 ```
 Marlin-Custom/Wanhao/Duplicator-6/Basic/Wanhao_Duplicator-6_Basic_2017-05-23.hex.zip
 ```
+
+### Build Date
+
+all builds performed on the same date will override each other
+
+build artifacts becomes frozen after date change to the next day
+
