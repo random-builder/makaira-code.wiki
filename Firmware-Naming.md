@@ -25,7 +25,7 @@ Marlin-Custom/Wanhao/Duplicator-6/Basic/Wanhao_Duplicator-6_Basic_2017-05-23.hex
 
 ### Build Date
 
-all builds performed on the same date will override each other
+latest build on a given date will override previous build artifacts
 
-build artifacts becomes frozen after date change to the next day
+all past build artifacts becomes frozen after the date change to the next day
 
